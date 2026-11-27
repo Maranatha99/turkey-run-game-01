@@ -1,6 +1,6 @@
 # Turkey Run! — Escape Thanksgiving Dinner
 
-[![make.fun](https://make.fun/badge/turkey-run-game-01)](https://make.fun/bounty/turkey-run-game-01) [![Rank](https://make.fun/badge/rank/turkey-run-game-01)](https://make.fun/bounty/turkey-run-game-01) [![Reward](https://make.fun/badge/reward/turkey-run-game-01)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) [![rank](https://make.fun/badge/turkey-run-game-01/Maranatha99/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) [![reward](https://make.fun/badge/turkey-run-game-01/Maranatha99/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 **[Play the bounty on make.fun](https://make.fun/bounty/turkey-run-game-01)** — my entry for the **turkey-run-game-01** bounty: *Make the best turkey escape game* ($250, top 20 paid).
 
@@ -61,3 +61,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Screenshots in `screenshots/` are real renders of the game in a browser
 (`?shot=title|play|escape|kitchen`, see `shots.json`).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=s11m3687&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
